@@ -1,0 +1,9 @@
+ok   Lemma 1 on 5 random graphs: 62307 pairs (dense set found by peeling, level), no violation, largest e/(lambda m) = 0.23
+ok   control: when all vertices of A are joined to the same vertices, Lemma 1 fails (1471 of 10420 pairs)
+ok   inequalities (2) and (3) on 4 balanced subgraphs with edges in low levels: parts [0.025, 0.009, 0.035, 0.015] <= 1/4
+ok   control: with x + log D - 2 in place of x + log D + 4 the part of the low levels is larger than 1/4
+ok   Theorem 2: procedure and conclusion on 30 pairs (graph, T_0); blocks used [0, 1]; smallest guaranteed density 0.83
+ok   control: three wrong outputs are rejected: ['maximum degree', 'density or minimum degree', 'not a subgraph']
+ok   Theorem 2, sampling step: largest part lost, exact binomials with mean >= 2: 0.0022 <= 3/8
+ok   control: for means below 2 more than 3/8 can be lost
+check_graphs: all ok (23 s)

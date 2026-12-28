@@ -1,0 +1,24 @@
+Noga Alon answered the question in 2008 (no). Added here is the order of the density that can be guaranteed when the balance parameter D grows with n. For graphs with n log n edges it is √(log n/log log n) for all D from 1 to 2^((log n)^(1/2 − ε)), and log D for all D from 2^√(log n) to n. In the first range the order was known for bounded D, and up to a factor √(log log n) for the other D; in the second range the upper bound is Alon's and the lower bound is new.
+
+**Statement.** A graph is D-balanced if its maximum degree is at most D times its minimum degree. Does every graph with n vertices and at least n log n edges contain an O(1)-balanced subgraph with m vertices and at least εm log m edges, where m → ∞ as n → ∞? (Erdős and Simonovits.)
+
+**Known.** Alon (Discrete Math. 308 (2008), Proposition 2.1): there are graphs with n log n edges in which all D-balanced subgraphs with m vertices have average degree at most 36(4√(log m) + log(64D) + 18). Janzer and Sudakov ([arXiv 2204.12455](https://arxiv.org/abs/2204.12455)): there is always a 64-balanced one with at least cm√(log m)/(log log m)^(3/2) edges. Chakraborti, Janzer, Methuku and Montgomery ([arXiv 2411.11785](https://arxiv.org/abs/2411.11785)): average degree Cr² log log n forces an r-regular subgraph. This gives cm√(log n/log log n) edges, and for each fixed D their other results imply that this order is right; they do not mention this question. Jiang and Longbrake ([arXiv 2507.03261](https://arxiv.org/abs/2507.03261)) made this deduction for graphs with n^(1+ε) edges and fixed D.
+
+**Result.** Let F(n, D) be the largest F such that every graph with n vertices and at least n log n edges has a D-balanced subgraph H with e(H) ≥ F·|H|. For large n, with constants that depend on ε only:
+
+- F(n, D) ≍ √(log n/log log n) if 0 ≤ log D ≤ (log n)^(1/2 − ε);
+- F(n, D) ≍ log D if √(log n) ≤ log D ≤ log n.
+
+So balance up to 2^((log n)^(1/2 − ε)) is no better than regularity, up to a constant factor. Between the two ranges F ≤ C√(log n/log(2 + log n/(log D)²)), and the order is known up to a factor √(log log n/log log log n). In the first range one graph works for all these D, and the bound also holds with the number m of vertices of H in place of n. PROOF.md has the analogue for n(log n)^a edges, a > 0; for a < 2 the change is at log D = (log n)^(1 − a/2).
+
+The main new part is the lower bound in the second range: *every graph with n vertices and ℓn edges, ℓ ≥ 16, has a D-balanced subgraph with at least ℓ log D/(64 log n) edges per vertex, if 2⁸(log n)² ≤ D ≤ n.*
+
+**Method.** *Upper bound:* the random bipartite graph of Pyber, Rödl and Szemerédi, in which each vertex of a class A chooses q random neighbours in each of the sets B_i of size n/2^(s_i). As in Proposition 5.1 of Chakraborti et al., the positions s_i form, up to rounding, a geometric progression with quotient 1 + 1/g, g = √(log n/log log n), and q is of order g. The change is that they start at (log n)^(1−ε) instead of at order g, so that consecutive sets differ in size by a factor larger than D. For a D-balanced subgraph with n/2^x vertices, sets with s_i ≤ x − x/g give few edges by a first moment bound, sets with s_i ≥ x + log D + 4 give at most a quarter of the edges, and at most three sets lie between.
+
+*Lower bound:* in a densest subgraph, take a bipartite part in which one side has only vertices of degree at most 8 times the average degree, and split the other side into blocks in which degrees differ by a factor of about D/log n. One of the at most 4 log n/log D blocks has its share of the edges. A random part of the first side, of the right size, brings the degrees in that block down to at most about D/log n times the average degree. Blocks and random part are used in a similar way by Janzer and Sudakov (Theorem 5.3, Lemma 3.7).
+
+**How to check.** The proofs are by hand (PROOF.md). One program checks the main inequalities between constants with the real parameters and the first moment bound with exact binomial coefficients. A second one tests the first moment bound on random graphs, and runs the procedure of the lower bound on 30 cases (10 graphs with n = 2^10 or 2^11 on the larger side, block widths T₀ = 4, 5, 8; too small for the range of D in the theorem) with an independent test of the output. Both contain controls that must fail. `sh run_all.sh` takes less than one minute.
+
+**What is not ours.** The answer to the question, the random graph and the division into three kinds of sets; the geometric progression of the set sizes and the lower bound in the first range (Chakraborti et al.); the upper bound log D for n log n edges (Alon); the two main steps of the lower bound (Janzer and Sudakov).
+
+**Status.** Open: the exact order between the two ranges, and constants. Written by an AI system (Claude Opus 5.6 in Claude Code) at the request of Daniel Seijo; no human mathematician has checked it.

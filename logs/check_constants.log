@@ -1,0 +1,36 @@
+ok   Theorem 1, a = 0.25, eps = 0.2188: all inequalities hold for log log n from 27.25 to 200
+ok   Theorem 1, a = 0.25, eps = 0.4375: all inequalities hold for log log n from 27.25 to 200
+ok   Theorem 1, a = 0.5, eps = 0.1875: all inequalities hold for log log n from 21.5 to 200
+ok   Theorem 1, a = 0.5, eps = 0.3750: all inequalities hold for log log n from 11.0 to 200
+ok   Theorem 1, a = 1, eps = 0.1250: all inequalities hold for log log n from 32.0 to 200
+ok   Theorem 1, a = 1, eps = 0.2500: all inequalities hold for log log n from 16.0 to 200
+ok   Theorem 1, a = 1.25, eps = 0.0938: all inequalities hold for log log n from 42.75 to 200
+ok   Theorem 1, a = 1.25, eps = 0.1875: all inequalities hold for log log n from 21.5 to 200
+ok   Theorem 1, a = 1.5, eps = 0.0625: all inequalities hold for log log n from 64.0 to 200
+ok   Theorem 1, a = 1.5, eps = 0.1250: all inequalities hold for log log n from 32.0 to 200
+ok   Theorem 1, a = 1.75, eps = 0.0312: all inequalities hold for log log n from 128.0 to 200
+ok   Theorem 1, a = 1.75, eps = 0.0625: all inequalities hold for log log n from 64.0 to 200
+ok   control: log D = (log n)^(1/2) is rejected for a = 1
+ok   Proposition 5, a = 0.25: all inequalities hold for log log n from 25.25 to 200, up to 21 values of D each (y >= 16 occurs from 7.75 on)
+ok   Proposition 5, a = 0.5: all inequalities hold for log log n from 9.0 to 200, up to 21 values of D each (y >= 16 occurs from 9.0 on)
+ok   Proposition 5, a = 1: all inequalities hold for log log n from 13.25 to 200, up to 21 values of D each (y >= 16 occurs from 13.25 on)
+ok   Proposition 5, a = 1.25: all inequalities hold for log log n from 17.75 to 200, up to 21 values of D each (y >= 16 occurs from 17.75 on)
+ok   Proposition 5, a = 1.5: all inequalities hold for log log n from 26.5 to 200, up to 21 values of D each (y >= 16 occurs from 26.5 on)
+ok   Proposition 5, a = 1.75: all inequalities hold for log log n from 52.75 to 200, up to 21 values of D each (y >= 16 occurs from 52.75 on)
+ok   control: a progression that starts at half the position is rejected
+ok   Theorem 1: s_i(1+1/g) <= s_(i+1) <= s_i(1+2/g) and J >= (g/2) ln(L/(2 s_1)) for the explicit lists of levels
+ok   Theorem 1: at most three middle levels (largest number seen 3, 294804 positions x)
+ok   control: with log D + 4 = 20 s_1/g there are more than three middle levels
+ok   Theorem 3, a = 0.25: all inequalities hold for the tested log n with 32 < log n <= 1048576
+ok   Theorem 3, a = 0.5: all inequalities hold for the tested log n with 40 < log n <= 1048576
+ok   Theorem 3, a = 0.75: all inequalities hold for the tested log n with 50 < log n <= 1048576
+ok   Theorem 3, a = 1: all inequalities hold for the tested log n with 50 < log n <= 1048576
+ok   Theorem 3, a = 1.5: all inequalities hold for the tested log n with 101 < log n <= 1048576
+ok   Theorem 3, a = 2: all inequalities hold for the tested log n with 161 < log n <= 1048576
+ok   Theorem 3, a = 2.5: all inequalities hold for the tested log n with 256 < log n <= 1048576
+ok   Theorem 3, a = 3: all inequalities hold for the tested log n with 322 < log n <= 1048576
+ok   Proposition 5: number of levels, number of edges and at most three middle levels for explicit lists of positions (largest number seen 3, 101098 positions x)
+ok   Lemma 1: first moment <= (16n/m)^(-2m) in 708 cases that are not empty, n <= 2^16
+ok   control: without the condition on lambda the first moment is larger than 1
+ok   Theorem 2: 4 <= T_0 <= log n, T_0 >= (log D)/2, 16 (log n) 2^(T_0)/T_0 <= D
+check_constants: all ok (1 s)
